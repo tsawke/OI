@@ -1,3 +1,5 @@
+[English](README.en.md)
+
 # TEXT
     https://zhuanlan.zhihu.com/p/89721008                           &数的因数个数与质因数分解的关系
     https://blog.csdn.net/liu16659/article/details/79093513         &最长不下降子序列详解
